@@ -182,7 +182,7 @@
   - src/models/arima_model.py: 8+ inline comments
   - src/metrics.py: 8+ inline comments
   - src/data_loader.py: 7+ inline comments
-  - .gitignore: Properly excludes data/, preprocessed/, .venv/, *.ipynb, etc.
+  - .gitignore: Properly excludes data/, preprocessed/, .venv/, generated notebook outputs, and non-submission notebooks while allowing `notebooks/*.ipynb`.
 - **Proof**: All Python files have clear documentation; .gitignore verified
 
 ### ✅ REQUIREMENT 9: SUBMISSION FORMAT

@@ -15,6 +15,7 @@ __pycache__/
 .ipynb_checkpoints/
 *.nbconvert.ipynb
 *.ipynb
+!notebooks/*.ipynb
 
 # OS
 .DS_Store
@@ -26,9 +27,3 @@ Thumbs.db
 
 # Kaggle credentials (safety)
 kaggle.json
-
-# Competition raw data — large files (~126MB), do not commit
-data/
-
-# Generated preprocessed data — recreatable via scripts/preprocess_data.py
-preprocessed/
